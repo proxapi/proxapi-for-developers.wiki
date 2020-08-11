@@ -16,16 +16,22 @@ There are many sections of the configuration file that are specific to ProxAPI; 
 
 The configuration file has this general surface. You can navigate to the documentation sections from the surface description.
 
-```javascript
 {
+
   headers: { ... }, // default headers to require, append, set, or remove
+
   accessControl: { ... }, // http CORS access control directives
-  [./paths](paths): { ... } // default path configurations
+
+  [paths](./paths): { ... } // default path configurations
+
   subscriptions: { ... } // subscription configurations, including path overrides
+
   target: { ... } // geocode targeting directives
+
   log: { ... }, // logging configuration
+
 }
-```
+
 
 The core function of ProxAPI is to route requests to specific API endpoints (paths) while tracking usage, providing security, and modifying requests or responses based on emergent business needs.
 
