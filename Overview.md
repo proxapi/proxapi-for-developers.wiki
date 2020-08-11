@@ -14,4 +14,21 @@ Although a WYSYWIG UI and CLI are on the roadmap, currently all configuration is
 
 There are many sections of the configuration file that are specific to ProxAPI; however, API path specifications are a super-set of the OpenAPI specification, so experienced API designers and developers should be able to quickly master ProxAPI configurations.
 
+The configuration file has this general surface. You can navigate to the documentation sections from the surface description.
+
+```javascript
+{
+  headers: { ... }, // default headers to require, append, set, or remove
+  accessControl: { ... }, // http CORS access control directives
+  [./paths](paths): { ... } // default path configurations
+  subscriptions: { ... } // subscription configurations, including path overrides
+  target: { ... } // geocode targeting directives
+  log: { ... }, // logging configuration
+}
+```
+
+The core function of ProxAPI is to route requests to specific API endpoints (paths) while tracking usage, providing security, and modifying requests or responses based on emergent business needs.
+
+
+
 
