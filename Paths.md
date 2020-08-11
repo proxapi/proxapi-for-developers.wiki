@@ -1,6 +1,6 @@
 ## Overview
 
-Path selectors work just like path selectors in OpenAPI with two enhancements, they can be a wildcard, i.e. `*`, or a (regular expression)[#Regular Expression].
+Path selectors work just like path selectors in OpenAPI with two enhancements, they can be a wildcard, i.e. `*`, or a (regular expression)[#regular-expression-paths].
 
 Path bodies are more general than OpenAPI bodies and "inherit" defaults from paths earlier and higher in the [route resolution](#Route Resolution) process. For example given the paths below, all `GET` requests for `/user` would be fulfilled for any server; whereas, `PUT` requests would only be successfully for `https://my.companyserver.com`. All other put requests would get `401` response because the browser `OPTIONS` request prior to the `PUT` will get the `allowOrigin: "https://my.companyserver.com"`. Or, if there is no `OPTIONS` request, ProxAPI will act as if there were one.
 
