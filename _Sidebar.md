@@ -1,2 +1,2 @@
-Home
-Paths
+* Home
+* Paths
