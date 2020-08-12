@@ -16,7 +16,7 @@ Although a WYSYWIG UI and CLI are on the roadmap, currently all configuration is
 
 There are many sections of the configuration file that are specific to ProxAPI; however, API path specifications are a super-set of the OpenAPI specification, so experienced API designers and developers should be able to quickly master ProxAPI configurations.
 
-The configuration file has this general surface. You can navigate to the documentation sections from the surface description. We suggest looking at the [paths](./Paths) section first.
+The configuration file has the general surface shown below. You can navigate to the documentation sections from the surface description. We suggest looking at the [paths](./Paths) section first.
 
 {
 
