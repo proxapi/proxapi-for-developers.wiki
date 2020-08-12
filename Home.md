@@ -24,7 +24,7 @@ The configuration file has this general surface. You can navigate to the documen
 
   accessControl: { ... }, // http CORS access control directives
 
-  [paths](/Paths): { ... } // default path configurations similar to OpenAPI
+  [paths](/Paths): { [...](/Paths) } // default path configurations similar to OpenAPI
 
   subscriptions: { ... } // subscription configurations, including path overrides
 
